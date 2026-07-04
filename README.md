@@ -135,20 +135,6 @@ I’m trying to build the taste and discipline to ship software that feels good,
 
 ---
 
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=T-Harsha-Vardhan&show_icons=true&theme=github_dark&hide_border=true" />
-
-<br />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=T-Harsha-Vardhan&layout=compact&theme=github_dark&hide_border=true" />
-
-</div>
-
----
-
 ## 2026 Focus
 
 ```txt
